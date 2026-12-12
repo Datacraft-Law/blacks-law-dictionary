@@ -14,10 +14,10 @@ The 3rd edition (1933) and every later edition are not here. See [Why only two e
 ```
 1st-edition-1891/
   text/    OCR text of three independent scans
-  pdf/     page images (Georgetown Law Library scan, split into parts)
+  pdf/     page images (Georgetown Law Library scan, 2 parts)
 2nd-edition-1910/
   text/    OCR text of five independent scans
-  pdf/     page images
+  pdf/     page images (Georgetown scan in 4 parts, plus the Google scan)
 structured/    entries as JSON and one Markdown file per letter, per edition
 tools/         parse_blacks.py, the parser that builds structured/
 SOURCES.md     where every file came from, with checksums

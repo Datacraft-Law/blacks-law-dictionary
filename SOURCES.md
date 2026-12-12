@@ -22,6 +22,16 @@ Rights marks are what the host records, not our own determination. "PDM" is the 
 | `folkscanomy-ALawDictionary1910.txt` | [ALawDictionary1910](https://archive.org/details/ALawDictionary1910) | Folksonomy collection | PDM | 8,092,289 | `0beec6f0870348aeb4e312e520f03f90` |
 | `petition-of-right-scan.txt` | [blacks-law-dictionary-2nd-edition-1910_Petition-of-Right](https://archive.org/details/blacks-law-dictionary-2nd-edition-1910_Petition-of-Right) | Uploader "Petition of Right" | none given | 7,164,766 | `f344cde36ee6508d996dfe1752b5abee` |
 
+## Page-image PDFs
+
+Original PDFs from the Internet Archive, checked against the Archive's md5 before splitting. GitHub rejects files over 100 MiB, so the Georgetown scans are split by page range without re-encoding.
+
+| File in repo | Archive item | Original md5 | Pages |
+|---|---|---|---|
+| `1st-edition-1891/pdf/georgetown-part1.pdf`, `part2` | dictionaryof_blac_1891_00_20160211 | `e316c5f5c6ce43abfdcf0703a6b49d0c` | 1 to 637, 638 to 1274 |
+| `2nd-edition-1910/pdf/georgetown-part1.pdf` to `part4` | lawdictionar_blac_1910_00 | `6eeb4c8e7811c7cf9701dba4d8433773` | 336 pages each, last 334 |
+| `2nd-edition-1910/pdf/google-alawdictionaryc00unkngoog.pdf` | alawdictionaryc00unkngoog | `815b7355b9200433e9bf89f1b6b284c5` | 1,328, unsplit |
+
 ## Considered and left out
 
 - **3rd edition (1933) and later.** Not yet in the US public domain. The copies on the Internet Archive are lending copies.
