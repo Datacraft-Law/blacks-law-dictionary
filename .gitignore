@@ -1,0 +1,11 @@
+# Editions still under copyright (3rd edition, 1933, and later) stay local.
+# Never commit them. Put your own lawfully obtained copy under private/.
+private/
+[0-9]*-edition-193[0-9]/
+[0-9]*-edition-19[4-9][0-9]/
+[0-9]*-edition-20[0-9][0-9]/
+structured/*-edition-193[0-9]/
+structured/*-edition-19[4-9][0-9]/
+structured/*-edition-20[0-9][0-9]/
+__pycache__/
+.pytest_cache/

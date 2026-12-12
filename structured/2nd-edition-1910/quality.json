@@ -1,0 +1,127 @@
+{
+ "entries": 12793,
+ "headword_confirmed_by_other_scan_pct": 90.9,
+ "headwords_repaired": 260,
+ "entries_recovered_from_other_scans": 434,
+ "headwords_with_odd_chars": 5,
+ "entries_with_near_empty_body": 26,
+ "scan_stats": {
+  "folkscanomy-ALawDictionary1910": {
+   "paragraphs": 37929,
+   "running_heads": 3929,
+   "continuations": 18442,
+   "subentries": 1624,
+   "out_of_order_merged": 1209,
+   "entries": 12704
+  },
+  "georgetown-law-library": {
+   "paragraphs": 36549,
+   "running_heads": 3866,
+   "continuations": 22564,
+   "subentries": 813,
+   "out_of_order_merged": 1494,
+   "entries": 7810
+  },
+  "google-books-R2c8AAAAIAAJ": {
+   "paragraphs": 38099,
+   "running_heads": 3659,
+   "continuations": 21112,
+   "subentries": 1598,
+   "out_of_order_merged": 965,
+   "entries": 10745
+  },
+  "google-books-alawdictionaryc00unkngoog": {
+   "paragraphs": 38136,
+   "running_heads": 3957,
+   "continuations": 21703,
+   "subentries": 1173,
+   "out_of_order_merged": 3600,
+   "entries": 7670
+  },
+  "petition-of-right-scan": {
+   "paragraphs": 43366,
+   "running_heads": 4259,
+   "continuations": 24812,
+   "subentries": 1055,
+   "out_of_order_merged": 865,
+   "entries": 12359
+  }
+ },
+ "sample": [
+  {
+   "headword": "GAUGETUM",
+   "agreeing": 2,
+   "body": "A gauge or gauging; a measure of the contents of any vessel."
+  },
+  {
+   "headword": "CONCESSI",
+   "agreeing": 2,
+   "body": "I have granted. At common law, in a feoffment or estate of inheritance, this word does not imply a warranty; it only creates a cevenant in a"
+  },
+  {
+   "headword": "INTERLOCUTORY",
+   "agreeing": 1,
+   "body": "Provisional; temporary; not final. Something intervening between the commencement and the end of a suit which decides some point or matter, "
+  },
+  {
+   "headword": "SACCUS",
+   "agreeing": 1,
+   "body": "L. Lat. In old English law. A sack. A quantity of wool weighing thirty or twenty-eight stone. Fleta, 1. 2, ¢ 79, § 10."
+  },
+  {
+   "headword": "APPENDIX",
+   "agreeing": 4,
+   "body": "A printed volume, used on an appeal to the English house of lords or privy council, containing the documents and other evidence presented in"
+  },
+  {
+   "headword": "BALIVA",
+   "agreeing": 0,
+   "body": "L Lat. In old English law. A bailiwick, or Jurisdiction."
+  },
+  {
+   "headword": "PASS-BOOK",
+   "agreeing": 4,
+   "body": "A book in which a bank or banker enters the deposits made by a customer, and which is retained by the latter. Also a book in which a merchan"
+  },
+  {
+   "headword": "BRETTWALDA",
+   "agreeing": 1,
+   "body": "In. Saxon law. .Theruler: of the Saxon heptarchy.."
+  },
+  {
+   "headword": "IGNORATIO ELENCHI",
+   "agreeing": 2,
+   "body": "A. term of logic, sometimes applied te pleadings and to arguments on appeal, which signifies a mistake of the question, that is, the mistake"
+  },
+  {
+   "headword": "PRO RATA",
+   "agreeing": 3,
+   "body": "Proportionately; according to a-certain rate, percentage, or proportion. Thus, the creditors (of the same class) of an insolvent estate are "
+  },
+  {
+   "headword": "AS",
+   "agreeing": 3,
+   "body": "In the Roman and civil law. A pound weight; and a coin originally weigh- {ing a pound, (called also “libra,’’) divided into twelve parts, ca"
+  },
+  {
+   "headword": "NOTE",
+   "agreeing": 3,
+   "body": "To make a brief written statement; to enter a memorandum; as to note an exception."
+  },
+  {
+   "headword": "DESPOIL",
+   "agreeing": 2,
+   "body": "This. word involves, in its signification, violence or clandestine means’ by which one is deprived of that which he Possesses. Its Spanish e"
+  },
+  {
+   "headword": "AMANUENSIS",
+   "agreeing": 2,
+   "body": "One who writes on behalf of another that which he dictates."
+  },
+  {
+   "headword": "BLANKS",
+   "agreeing": 3,
+   "body": "A kind of white money, (value 8d.,) coined by Henry V. in‘those parts of - France which were then subject to England; forbidden to be curren"
+  }
+ ]
+}

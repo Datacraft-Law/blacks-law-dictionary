@@ -1,0 +1,111 @@
+{
+ "entries": 17587,
+ "headword_confirmed_by_other_scan_pct": 94.1,
+ "headwords_repaired": 116,
+ "entries_recovered_from_other_scans": 0,
+ "headwords_with_odd_chars": 6,
+ "entries_with_near_empty_body": 79,
+ "scan_stats": {
+  "georgetown-law-library": {
+   "paragraphs": 34366,
+   "running_heads": 3891,
+   "continuations": 12174,
+   "subentries": 0,
+   "out_of_order_merged": 1005,
+   "entries": 17295
+  },
+  "internet-archive-202209": {
+   "paragraphs": 34936,
+   "running_heads": 3698,
+   "continuations": 12755,
+   "subentries": 3,
+   "out_of_order_merged": 856,
+   "entries": 17587
+  },
+  "petition-of-right-scan": {
+   "paragraphs": 25754,
+   "running_heads": 2567,
+   "continuations": 11281,
+   "subentries": 1,
+   "out_of_order_merged": 1050,
+   "entries": 10853
+  }
+ },
+ "sample": [
+  {
+   "headword": "MEINY, MEINE, or MEINIE",
+   "agreeing": 1,
+   "body": "The royal household; a retinue."
+  },
+  {
+   "headword": "DISORDER",
+   "agreeing": 2,
+   "body": "Turbulent or riotous behavior; immoral or indecent conduct. The breach of the public decorum and morality."
+  },
+  {
+   "headword": "PRESENTEE",
+   "agreeing": 1,
+   "body": "In ecclesiastical law. A clerk who has been presented by his patron to a bishop in order to be instituted ina church."
+  },
+  {
+   "headword": "BAS CHEVALIERS",
+   "agreeing": 2,
+   "body": "In old English law. Low. or inferior knights, by tenure of a base military fee, as distinguished from barons and bannerets, who were the chi"
+  },
+  {
+   "headword": "CARUE",
+   "agreeing": 2,
+   "body": "A carve of land; piow-land. F Britt. c. 84."
+  },
+  {
+   "headword": "YEAR, DAY, AND WASTE",
+   "agreeing": 0,
+   "body": "In English law. An ancient prerogative of the ¶ king, whereby he was entitled to the profits, for a year and a day, of the lands of persons "
+  },
+  {
+   "headword": "COMITATU COMMISSO",
+   "agreeing": 2,
+   "body": "A writ or commission, whereby a sheriff is authorized to enter upon the charges of a county. Reg. Orig. 295."
+  },
+  {
+   "headword": "PARENT",
+   "agreeing": 1,
+   "body": "The lawful father or the mother of a person. This word is distinguished from “ancestors” in including only the immediate progenitors of the "
+  },
+  {
+   "headword": "BONDED WAREHOUSE",
+   "agreeing": 1,
+   "body": "See WARE- HOUSE SYSTEM."
+  },
+  {
+   "headword": "TRESPASS VI ET ARMIS",
+   "agreeing": 1,
+   "body": "Trespass with force and arms. The common-law action for damages for any injury committed by the defendant with direct and immediate force or"
+  },
+  {
+   "headword": "FUTURE ESTATE",
+   "agreeing": 2,
+   "body": "An estate which is not now vested in the grantee, but is to commence in possession at some future time. It includes remainders, reversions, "
+  },
+  {
+   "headword": "ASSIGNATION",
+   "agreeing": 2,
+   "body": "A Scotch law term equivalent to assignment, (g. 0.) ¶ Assignatus utitur jure auctoris. An assignee uses the right of hia principal; an assig"
+  },
+  {
+   "headword": "CITATIO AD REASSUMENDAM CAUSAM",
+   "agreeing": 2,
+   "body": "A summons to take up the cause. A process, in the civil law, which issued when one of the parties to a suit died before its determination, f"
+  },
+  {
+   "headword": "REPUBLIC",
+   "agreeing": 1,
+   "body": "A commonwealth; a state in which the exercise of the sovereign power is lodged in representatives elected by the people. Webster. ¶ In a wid"
+  },
+  {
+   "headword": "RACK-RENT",
+   "agreeing": 1,
+   "body": "A rent of the full value of the tenement, or near it. 2 Bl. Comm. 43."
+  }
+ ]
+}
