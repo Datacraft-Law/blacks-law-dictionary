@@ -25,6 +25,20 @@ SOURCES.md     where every file came from, with checksums
 
 Several scans exist for each edition, made by different libraries and volunteers. They carry different OCR errors, so a term that is garbled in one is often clean in another. Each file name starts with the scan it came from. [SOURCES.md](SOURCES.md) lists the Internet Archive identifier, the owner of the scan, its rights mark and the MD5 of each file.
 
+## Page images
+
+Scanned page images (PDF, from the Internet Archive; checksums in [SOURCES.md](SOURCES.md)). The Georgetown scans are split by page range to stay under GitHub's 100 MiB file limit.
+
+| Edition | PDF | Pages |
+| --- | --- | --- |
+| 1891 | [Georgetown part 1](1st-edition-1891/pdf/georgetown-part1.pdf) | 1 to 637 |
+| 1891 | [Georgetown part 2](1st-edition-1891/pdf/georgetown-part2.pdf) | 638 to 1274 |
+| 1910 | [Georgetown part 1](2nd-edition-1910/pdf/georgetown-part1.pdf) | 1 to 336 |
+| 1910 | [Georgetown part 2](2nd-edition-1910/pdf/georgetown-part2.pdf) | 337 to 672 |
+| 1910 | [Georgetown part 3](2nd-edition-1910/pdf/georgetown-part3.pdf) | 673 to 1008 |
+| 1910 | [Georgetown part 4](2nd-edition-1910/pdf/georgetown-part4.pdf) | 1009 to 1342 |
+| 1910 | [Google scan](2nd-edition-1910/pdf/google-alawdictionaryc00unkngoog.pdf) | 1 to 1328 |
+
 ## Why only two editions
 
 Henry Campbell Black wrote the 1st and 2nd editions. In the United States, works published before 1931 are in the public domain as of 2026, which covers both. Black died in 1927, so both are also out of copyright in countries that protect works for the life of the author plus 70 years.
